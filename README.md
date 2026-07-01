@@ -39,7 +39,7 @@ divyansh = {
                       "B.Sc Mathematics, Statistics & CS — NPC (2024)",  # dual degree
                     ],
     "identity"    : ["Full-Stack Developer", "AI/GenAI Engineer", "Freelance Dev"],
-    "stack"       : ["React", "Django", "TypeScript", "Python", "LangChain", "n8n"],
+    "stack"       : ["Next.js", "React", "Django", "TypeScript", "Python", "LangChain", "LangGraph", "n8n"],
     "currently"   : "Building AI-powered web apps & looking for SDE/AI internships",
     "fun_fact"    : "I finished a B.Sc while starting a B.Tech. Stats brain + dev hands.",
 }
@@ -52,6 +52,54 @@ divyansh = {
 > I don't collect tutorial projects. Every repo here is something I shipped — with real users, real clients, or real hackathon stakes.
 
 <br/>
+
+### 🎓 NextCampus — AI College Discovery Platform (RAG)
+> *Full-Stack · Next.js 16 + PostgreSQL + pgvector + Gemini API · Live on Vercel*
+
+A full-stack platform for discovering, comparing, and shortlisting Indian engineering colleges — 28+ real IITs, NITs, IIITs, and top private/government institutions. A **RAG layer** runs on **pgvector embedded directly inside PostgreSQL** (no separate vector DB), powering a grounded AI College Advisor chat widget, per-college AI Insights, and an AI-generated Compare Verdict. Grounded, data-backed answers are explicitly separated from AI-speculated content to avoid hallucinated claims.
+
+| Layer | Tech |
+|-------|------|
+| Frontend | Next.js 16 (App Router) · TypeScript · Tailwind CSS · Framer Motion |
+| Backend | Next.js API Routes · Prisma ORM |
+| Database | PostgreSQL (Neon) · pgvector for embedding-based similarity search |
+| AI Layer | Gemini embeddings (`gemini-embedding-001`) + generation (`gemini-flash-latest`) · RAG |
+| Auth | JWT-based auth with bcrypt password hashing |
+| Deploy | Vercel |
+
+**Key achievements:**
+- 🔎 RAG-grounded semantic search over 28+ colleges via Gemini embeddings + pgvector cosine similarity — no separate vector-DB infra
+- 🤖 AI College Advisor chat widget + AI Insights + Compare Verdict, with grounded vs. speculative content clearly labelled
+- 🔐 JWT-authenticated dashboard with save/compare (up to 3 colleges side-by-side)
+- 🛠️ Resolved a monorepo Vercel deployment issue and shipped full mobile responsiveness
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-next--campus--pearl.vercel.app-00d4aa?style=for-the-badge&logo=vercel&logoColor=white)](https://next-campus-pearl.vercel.app)
+[![GitHub](https://img.shields.io/badge/View_Repo-DIVYANSH1610%2FNext--Campus-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIVYANSH1610/Next-Campus)
+
+---
+
+### 🧠 LeetCode AI Sync — Automated RAG-Powered Solution Archive
+> *AI Automation · Python + Gemini API + ChromaDB + GitHub Actions · Runs Every 6h*
+
+An end-to-end pipeline that automatically syncs accepted LeetCode submissions to GitHub, enriches each one with Gemini-generated approach explanations, complexity analysis, and pattern tags, then embeds the whole archive into ChromaDB — turning solved problems into a **semantically queryable RAG knowledge base**. Ask *"have I solved anything like this before?"* and get a grounded answer against your own solved history.
+
+| Layer | Tech |
+|-------|------|
+| Data Source | LeetCode GraphQL API |
+| Enrichment | Gemini 2.5 Flash-Lite (approach, complexity, pattern, improvements) |
+| Vector Store | ChromaDB · `gemini-embedding-001` embeddings |
+| RAG Interface | Rich-based CLI query loop |
+| Automation | GitHub Actions cron (every 6 hours) |
+
+**Key achievements:**
+- 🔁 Fully automated sync → enrich → embed pipeline on a 6-hour GitHub Actions cron, zero manual upkeep
+- 🧩 Idempotent upserts prevent duplicate processing on interrupted or re-triggered runs
+- 🤖 Gemini-powered enrichment turns bare solution files into reviewable study artifacts, like a senior engineer's PR review
+- 🔎 RAG knowledge base over the full archive via ChromaDB + Gemini embeddings
+
+[![GitHub](https://img.shields.io/badge/View_Repo-DIVYANSH1610%2Fleetcode--ai--sync-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIVYANSH1610/leetcode-ai-sync)
+
+---
 
 ### 🚗 MotoE Garage — AI-Powered Car Intelligence Platform
 > *Full-Stack · React + Django REST + Generative AI · Live on Vercel*
@@ -181,6 +229,7 @@ Dynamic city explorer with live weather, image galleries, Wikipedia summaries, a
 <div align="center">
 
 ### 🖥️ Frontend
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -192,16 +241,27 @@ Dynamic city explorer with live weather, image galleries, Wikipedia summaries, a
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js API Routes](https://img.shields.io/badge/Next.js_API_Routes-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### 🤖 AI / Generative AI
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
 ![Groq AI](https://img.shields.io/badge/Groq_AI-F55036?style=for-the-badge&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG_Pipelines-00d4aa?style=for-the-badge&logoColor=white)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-00d4aa?style=for-the-badge&logoColor=white)
+
+### 🗄️ Databases & Vector Stores
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=black)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-00d4aa?style=for-the-badge&logoColor=white)
+![Prisma ORM](https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 ### 📊 Data Science
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -212,9 +272,17 @@ Dynamic city explorer with live weather, image galleries, Wikipedia summaries, a
 ### ☁️ Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![IBM Cloud](https://img.shields.io/badge/IBM_Cloud-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### 📐 System Design
+![Scalable Architecture](https://img.shields.io/badge/Scalable_Architecture-0f3460?style=for-the-badge&logoColor=white)
+![API Design](https://img.shields.io/badge/API_Design-0f3460?style=for-the-badge&logoColor=white)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-0f3460?style=for-the-badge&logoColor=white)
+![Caching Strategies](https://img.shields.io/badge/Caching_Strategies-0f3460?style=for-the-badge&logoColor=white)
 
 </div>
 
