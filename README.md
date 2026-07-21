@@ -295,10 +295,10 @@ Dynamic city explorer with live weather, image galleries, Wikipedia summaries, a
 <table>
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Divyansh1610&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" height="175"/>
+      <img src="https://github-stats-extended.vercel.app/api?username=Divyansh1610&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" height="175"/>
     </td>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyansh1610&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=8" height="175"/>
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Divyansh1610&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=8" height="175"/>
     </td>
   </tr>
 </table>
