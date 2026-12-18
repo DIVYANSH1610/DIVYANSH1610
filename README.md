@@ -101,23 +101,24 @@ An end-to-end pipeline that automatically syncs accepted LeetCode submissions to
 
 ---
 
-### 🚗 MotoE Garage — AI-Powered Car Intelligence Platform
-> *Full-Stack · React + Django REST + Generative AI · Live on Vercel*
+### 🚗 MotoE Garage (AutoIntel) — AI Car Intelligence & Telemetry Platform
+> *Full-Stack · React 19 + Django 6 REST + Gemini 2.5 Flash · Live on Vercel & Render*
 
-A full-stack car intelligence platform where users explore, compare, and get AI-driven recommendations on 30+ car models. Features a **Garage Assistant** and **Used Car Advisor** powered by real-time AI inference.
+A full-stack, racing-cockpit automotive platform featuring a **240-frame interactive 360° hero viewer**, **30 flagship car dossiers** enriched via cached Wikipedia summaries, a **Head-to-Head Compare Arena** (up to 3 cars side-by-side with AI verdicts), a multi-turn **AI Garage Assistant**, and an **8-factor Used Car Buying Advisor**.
 
 | Layer | Tech |
 |-------|------|
-| Frontend | React (Vite) · Tailwind CSS · shadcn/ui · Framer Motion |
-| Backend | Django REST Framework · Session Auth · CSRF Protection |
-| AI Layer | Generative AI modules · Real-time inference · Contextual recommendations |
-| Deploy | Vercel (frontend) · Django backend |
+| Frontend | React 19 (Vite 8) · React Router v7 · Framer Motion · Swiper · Custom Racing HUD CSS |
+| Backend | Django 6 · Django REST Framework · Session Auth + CSRF Protection |
+| AI Layer | Gemini 2.5 Flash · Keyword-Weighted RAG · Multi-Factor Scoring Engine + Rule-Based Fallbacks |
+| Data & Storage | Cached JSON Catalog (30 cars) · Wikipedia API Cache · SQLite / PostgreSQL (Favorites, Saved Comparisons, Activity Feed) |
+| Deploy | Vercel (Frontend SPA) · Render (Backend API & Media) |
 
 **Key achievements:**
-- 🔒 90% reduction in unauthorized access risk via session + CSRF security architecture
-- 🤖 AI Garage Assistant delivering real-time, input-aware car recommendations
-- 📦 Scalable JSON-driven architecture supporting 30+ car models
-- 🚀 Live and production-deployed
+- 🏎️ Interactive 360° showroom viewer, live catalog search/filter/sort, and a Performance Telemetry Leaderboard (Power, Top Speed, 0–100 km/h)
+- ⚖️ Head-to-Head Compare Arena comparing 2–3 cars with normalized telemetry bars, Best-in-Class badges, saved comparisons, and priority-aware AI verdicts
+- 🤖 Multi-turn AI Garage Assistant (catalog RAG + car-scoped modal chat) and an 8-factor Used Car Buying Advisor with INR fair-price guidance & inspection checklists
+- 🔒 Session + CSRF authentication protecting Favorites, AI endpoints, and a live user Dashboard with saved machines and timestamped activity history
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-moto--e.vercel.app-00d4aa?style=for-the-badge&logo=vercel&logoColor=white)](https://moto-e.vercel.app)
 [![GitHub](https://img.shields.io/badge/View_Repo-DIVYANSH1610%2FMotoE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIVYANSH1610/MotoE)
